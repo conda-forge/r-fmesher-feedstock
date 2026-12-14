@@ -3,7 +3,7 @@
 
 package:
   name: r-fmesher
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d98e310760a19d1ffd92cedce0460a45cfc3d5d228991d07b0a7627a7b81995c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
